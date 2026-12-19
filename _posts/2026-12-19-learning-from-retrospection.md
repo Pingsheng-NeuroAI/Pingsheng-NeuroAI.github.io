@@ -1,5 +1,5 @@
 ---
-title: "What can a wrong answer teach a reasoning model?"
+title: "Learning from Retrospection: Retrospective Rewards for Reasoning Complexity"
 date: 2026-12-19
 permalink: /posts/2026/12/learning-from-retrospection/
 excerpt: "Eight wrong answers can get the same score, even when one is a single edit away from a solution. In Learning from Retrospection, we trained a small Transformer to spot surprising steps inside those answers."
