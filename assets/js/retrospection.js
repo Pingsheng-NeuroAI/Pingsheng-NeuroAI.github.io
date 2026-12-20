@@ -3,6 +3,7 @@ const controls = puzzle.querySelector('.lears-operators');
 const buttons = controls.querySelectorAll('button');
 const symbol = puzzle.querySelector('[data-symbol]');
 const result = puzzle.querySelector('output');
+const exploration = puzzle.closest('figure').querySelector('[data-explore]');
 const solution = puzzle.closest('figure').querySelector('[data-solution]');
 
 // Exact values for 8 followed by the chosen operation and one third.
@@ -16,7 +17,9 @@ for (const button of buttons) {
     }
     symbol.textContent = operator;
     result.textContent = `8 ${operator} ⅓ = ${answers[operator]}`;
-    solution.hidden = answers[operator] !== '24';
+    const solved = answers[operator] === '24';
+    exploration.hidden = solved;
+    solution.hidden = !solved;
   });
 }
 

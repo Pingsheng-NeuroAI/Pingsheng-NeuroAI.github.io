@@ -13,6 +13,15 @@
 
 .lears-figure figcaption strong { color: var(--profile-ink); }
 
+.lears-intuition {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  align-items: end;
+  gap: .75rem;
+  padding: .75rem;
+  background: white;
+}
+
 .lears-puzzle {
   display: grid;
   justify-items: center;
@@ -101,7 +110,6 @@
 }
 
 .lears-method {
-  max-width: 32rem;
   padding: .7rem;
   background: white;
 }
